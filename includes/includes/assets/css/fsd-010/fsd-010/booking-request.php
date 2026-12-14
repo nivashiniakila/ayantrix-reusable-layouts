@@ -52,6 +52,6 @@
         <button type="submit">Request Booking</button>
     </form>
 </main>
-
+<script src="validation.js" defer></script>
 </body>
 </html>
