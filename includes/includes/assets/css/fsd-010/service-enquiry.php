@@ -45,6 +45,6 @@
         <button type="submit">Submit Enquiry</button>
     </form>
 </main>
-
+<script src="validation.js" defer></script>
 </body>
 </html>
